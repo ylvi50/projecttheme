@@ -1,0 +1,28 @@
+/*
+ * Constants
+ *
+ * Keep colors and reusable theme values here.
+ */
+:root {
+  --theme-color-primary: #FF6203;
+  --theme-color-secondary: #ADADAD;
+  --theme-color-tertiary: #1E1E1E;
+  --theme-color-accent: #FF6203;
+  --theme-color-accent-2: #FF6203;
+  --theme-color-body: #FFFFFF;
+
+  --theme-transition: all 0.3s ease-in-out;
+
+  --theme-font-body: 'Inter', Arial,sans-serif;
+  --theme-font-heading: 'Archivo Black', Arial,sans-serif;
+
+  --theme-font-size-heading: 128px;
+  --theme-font-size-heading-mobile: 72px;
+  --theme-font-size-medium: 32px;
+  --theme-font-size-text-heading: 24px;
+  --theme-font-size-text: 16px;
+
+
+  --theme-line-height-small: 1.4;
+  --theme-line-height-large: 1.2;
+}

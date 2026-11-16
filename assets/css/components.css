@@ -1,0 +1,115 @@
+/*
+ * Components
+ */
+.intro-image {
+  display: block;
+}
+
+/*** Button ***/
+
+.btn-primary,
+.btn-secondary {
+  border-radius: 0.75rem;
+  padding: 0.75rem 1.5rem;
+}
+
+.btn-primary {
+  background-color: var(--theme-color-primary);
+  color: white;
+}
+
+.btn-secondary {
+  background-color: var(--theme-color-secondary);
+  color: white;
+}
+
+
+/*** Image Slider ***/
+
+.projecttheme-image-slider .carousel-inner {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.projecttheme-image-slider .carousel-item,
+.projecttheme-image-slider .carousel-item img {
+  height: 100%;
+}
+
+.projecttheme-image-slider .carousel-item img {
+  object-fit: cover;
+}
+
+/*** Project Highlight ***/
+
+.project-highlight__image {
+
+ width: 100%;
+
+ aspect-ratio: 4 / 3;
+
+ object-fit: cover;
+
+ border-radius: 1rem;
+
+}
+
+.project-highlight__summary{
+
+ margin-bottom: 0.5rem;
+
+ color: var(--theme-color-primary);
+
+ font-size: 0.875rem;
+
+ font-weight: 700;
+
+ letter-spacing: 0.08em;
+
+ text-transform: uppercase;
+
+}
+
+.project-highlight__text {
+ margin-bottom: 1.5rem;
+}
+
+/*** First Try ***/
+
+.first_try__image {
+
+ width: 100%;
+ aspect-ratio: 4 / 3;
+ object-fit: cover;
+ border-radius: 1rem;
+
+}
+
+.first_try__body {
+ margin-bottom: 1.5rem;
+}
+
+.first_try__heading {
+ margin-bottom: 0.75rem;
+ color: var(--theme-color-primary);
+}
+
+/*** Second Try ***/
+
+.second_try__image {
+
+ width: 100%;
+ aspect-ratio: 4 / 3;
+ object-fit: cover;
+ border-radius: 1rem;
+
+}
+
+.second_try__body {
+ margin-bottom: 1.5rem;
+}
+
+.second_try__heading {
+ margin-bottom: 0.75rem;
+ color: var(--theme-color-primary);
+}
