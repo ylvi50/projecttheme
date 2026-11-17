@@ -60,6 +60,137 @@
   font-weight: 700;
 }
 
+/*** Body ***/
+
+.body {
+  background-color: #fff;
+  color: var(--theme-color-tertiary);
+}
+
+.body__booking {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(2rem, 8vw, 8rem);
+}
+
+.body__heading {
+  margin-bottom: 0.75rem;
+  font-size: clamp(2.5rem, 5vw, 5rem);
+  line-height: 1;
+}
+
+.body__intro {
+  max-width: 28rem;
+  margin-bottom: 3rem;
+  color: var(--theme-color-secondary);
+  font-size: clamp(1.25rem, 2.2vw, 2rem);
+  line-height: 1.25;
+}
+
+.body__contact-details {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.body__contact-name {
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.body__contact-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.body__contact-icon {
+  width: 1.25rem;
+  text-align: center;
+}
+
+.body__cta,
+.body__activity-title {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 191px;
+  height: 76px;
+  border-radius: 999px;
+  background-color: var(--theme-color-primary);
+  color: var(--theme-color-tertiary);
+}
+
+.body__cta {
+  flex: 0 0 auto;
+  padding: 0.875rem 1.5rem;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.body__hours-heading {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.body__hours-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.625rem 0;
+  border-bottom: 1px solid var(--theme-color-secondary);
+  font-size: 0.875rem;
+}
+
+.body__activities {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 3vw, 3rem);
+  margin-top: clamp(3rem, 7vw, 6rem);
+}
+
+.body__activity {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 1;
+  background-color: var(--theme-color-secondary);
+}
+
+.body__activity-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.body__activity-title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  padding: 0.625rem 1.25rem;
+  transform: translate(-50%, -50%);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+@media (max-width: 767.98px) {
+  .body__booking,
+  .body__activities {
+    grid-template-columns: 1fr;
+  }
+
+  .body__contact-details {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
 /*** Button ***/
 
 .btn-primary,
