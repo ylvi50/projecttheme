@@ -1470,8 +1470,8 @@
                 },
                 "layout_6afae9b884a49": {
                     "key": "layout_6afae9b884a49",
-                    "name": "fist_try",
-                    "label": "fist try",
+                    "name": "first_try",
+                    "label": "first try",
                     "display": "block",
                     "sub_fields": [
                         {
@@ -1611,7 +1611,7 @@
                             "label": "Image",
                             "name": "image",
                             "aria-label": "",
-                            "type": "gallery",
+                            "type": "image",
                             "instructions": "",
                             "required": 0,
                             "conditional_logic": 0,
@@ -1620,10 +1620,10 @@
                                 "class": "",
                                 "id": ""
                             },
+                            "uploader": "",
                             "return_format": "id",
                             "library": "all",
-                            "min": "",
-                            "max": "",
+                            "acfe_thumbnail": 0,
                             "min_width": "",
                             "min_height": "",
                             "min_size": "",
@@ -1631,7 +1631,97 @@
                             "max_height": "",
                             "max_size": "",
                             "mime_types": "",
-                            "insert": "append",
+                            "allow_in_bindings": 0,
+                            "preview_size": "medium"
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Interaktive Elemente"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
+                "layout_head_20261117": {
+                    "key": "layout_head_20261117",
+                    "name": "head",
+                    "label": "Head",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_head_heading_20261117",
+                            "label": "Heading",
+                            "name": "heading",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_head_subheading_20261117",
+                            "label": "Subheading",
+                            "name": "subheading",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_head_image_20261117",
+                            "label": "Decorative Image",
+                            "name": "image",
+                            "aria-label": "",
+                            "type": "image",
+                            "instructions": "Optional graphic displayed behind the heading.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "uploader": "",
+                            "return_format": "id",
+                            "library": "all",
+                            "acfe_thumbnail": 0,
+                            "min_width": "",
+                            "min_height": "",
+                            "min_size": "",
+                            "max_width": "",
+                            "max_height": "",
+                            "max_size": "",
+                            "mime_types": "",
+                            "allow_in_bindings": 0,
                             "preview_size": "medium"
                         }
                     ],
@@ -1688,5 +1778,5 @@
             "json"
         ]
     },
-    "modified": 1794923320
+    "modified": 1794930689
 }

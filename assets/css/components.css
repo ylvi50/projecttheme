@@ -5,6 +5,61 @@
   display: block;
 }
 
+/*** Head ***/
+
+.head {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+  overflow: hidden;
+  padding-block: clamp(3rem, 8vh, 6rem) !important;
+  background-color: var(--theme-color-tertiary);
+  color: #fff;
+}
+
+.head > .container-lg {
+  width: 100%;
+}
+
+.head__content {
+  position: relative;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+  min-height: clamp(30rem, 75vh, 62.5rem);
+  text-align: center;
+}
+
+.head__image {
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  left: 50%;
+  width: min(80%, 70rem);
+  height: auto;
+  max-height: 80%;
+  object-fit: contain;
+  transform: translate(-50%, -50%);
+}
+
+.head__copy {
+  max-width: 100%;
+}
+
+.head__heading {
+  margin-bottom: 1.5rem;
+  font-size: clamp(3rem, 8vw, 8rem);
+  line-height: 1;
+}
+
+.head__subheading {
+  margin-bottom: 0;
+  color: var(--theme-color-secondary);
+  font-size: clamp(1.25rem, 2.5vw, 2rem);
+  font-weight: 700;
+}
+
 /*** Button ***/
 
 .btn-primary,
@@ -20,7 +75,7 @@
 
 .btn-secondary {
   background-color: var(--theme-color-secondary);
-  color: white;
+  color: #FF6203;
 }
 
 

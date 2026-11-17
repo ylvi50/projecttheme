@@ -41,7 +41,7 @@
 
 @font-face {
   font-display: swap;
-  font-family: 'Inter';
+  font-family: 'archivo-black';
   font-style: normal;
   font-weight: 500;
   src: url('assets/fonts/archivo-black-v23-latin-regular.woff2') format('woff2');
@@ -49,7 +49,7 @@
 
 @font-face {
   font-display: swap;
-  font-family: 'Inter';
+  font-family: 'archivo-black';
   font-style: normal;
   font-weight: 400;
   src: url('assets/fonts/archivo-black-v23-latin-regular.woff2') format('woff2');
