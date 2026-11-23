@@ -109,11 +109,6 @@
   stroke-width: 2;
 }
 
-.site-header__pattern {
-  height: 32px;
-  background-color: var(--theme-color-tertiary);
-}
-
 @media (max-width: 767.98px) {
   .site-header {
     position: fixed;
@@ -141,9 +136,6 @@
     height: 36px;
   }
 
-  .site-header__pattern {
-    height: 24px;
-  }
 }
 
 @media (max-width: 380px) {

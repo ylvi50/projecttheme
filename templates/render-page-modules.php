@@ -43,6 +43,12 @@ while (have_rows('page_modules')) : the_row();
     case 'body_sports':
       get_template_part('template-parts/flex/layout', 'body-sports'); break;
 
+    case 'body_premises':
+      get_template_part('template-parts/flex/layout', 'body-premises'); break;
+
+    case 'body_time_table':
+      get_template_part('template-parts/flex/layout', 'body-time-table'); break;
+
     case 'body':
       get_template_part('template-parts/flex/layout', 'body'); break;
 

@@ -60,7 +60,6 @@
         ?>
       </nav><!-- #site-navigation -->
     </div><!-- .site-header__main -->
-    <div class="site-header__pattern" aria-hidden="true"></div>
   </header><!-- #masthead -->
 
   <div id="content" class="site-content">

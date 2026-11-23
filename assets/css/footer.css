@@ -55,8 +55,9 @@ footer {
 
 .footer-module__heading {
   margin-bottom: 1.75rem;
+  font-family: var(--theme-font-heading);
   font-size: 1.125rem;
-  font-weight: 500;
+  font-weight: 400;
 }
 
 .footer-module__contact,
@@ -80,7 +81,7 @@ footer {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 1rem;
+  gap: 1.25rem;
   margin: 0;
 }
 
@@ -88,14 +89,14 @@ footer {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 2rem;
-  min-height: 2rem;
+  min-width: 2.5rem;
+  min-height: 2.5rem;
   color: inherit;
 }
 
 .footer-module__social-link svg {
-  width: 1.75rem;
-  height: 1.75rem;
+  width: 2.5rem;
+  height: 2.5rem;
   fill: none;
   stroke: currentColor;
   stroke-width: 2;

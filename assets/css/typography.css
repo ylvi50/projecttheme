@@ -6,53 +6,16 @@
   font-display: swap;
   font-family: 'Inter';
   font-style: normal;
-  font-weight: 500;
-  src: url('../fonts/Inter-Regular.woff2') format('woff2');
+  font-weight: 400;
+  src: url('../fonts/inter-v20-latin-regular.woff2') format('woff2');
 }
 
 @font-face {
   font-display: swap;
-  font-family: 'Inter';
+  font-family: 'Archivo Black';
   font-style: normal;
   font-weight: 400;
-  src: url('../fonts/Inter-Regular.woff2') format('woff2');
-}
-@font-face {
-  font-display: swap;
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 300;
-  src: url('../fonts/Inter-Regular.woff2') format('woff2');
-}
-@font-face {
-  font-display: swap;
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 200;
-  src: url('../fonts/Inter-Regular.woff2') format('woff2');
-}
-@font-face {
-  font-display: swap;
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 100;
-  src: url('../fonts/Inter-Regular.woff2') format('woff2');
-}
-
-@font-face {
-  font-display: swap;
-  font-family: 'archivo-black';
-  font-style: normal;
-  font-weight: 500;
-  src: url('assets/fonts/archivo-black-v23-latin-regular.woff2') format('woff2');
-}
-
-@font-face {
-  font-display: swap;
-  font-family: 'archivo-black';
-  font-style: normal;
-  font-weight: 400;
-  src: url('assets/fonts/archivo-black-v23-latin-regular.woff2') format('woff2');
+  src: url('../fonts/archivo-black-v23-latin-regular.woff2') format('woff2');
 }
 
 
@@ -78,7 +41,7 @@ h4,
 h5,
 h6 {
   font-family: var(--theme-font-heading);
-  font-weight: 500;
+  font-weight: 400;
   line-height: var(--theme-line-height-large);
 }
 
