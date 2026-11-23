@@ -40,6 +40,9 @@ while (have_rows('page_modules')) : the_row();
     case 'body':
       get_template_part('template-parts/flex/layout', 'body'); break;
 
+    case 'footer':
+      get_template_part('template-parts/flex/layout', 'footer'); break;
+
     case 'intro':
       get_template_part('template-parts/flex/layout', 'intro'); break;
 
