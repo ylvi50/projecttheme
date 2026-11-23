@@ -59,6 +59,60 @@
   font-weight: 700;
 }
 
+/*** Head Sports ***/
+
+.head-sports {
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  min-height: clamp(24rem, 55vh, 36rem);
+  padding-block: clamp(4rem, 8vw, 7rem) !important;
+  background-color: #fff;
+  color: var(--theme-color-tertiary);
+  text-align: center;
+}
+
+.head-sports > .container-lg {
+  width: 100%;
+}
+
+.head-sports__heading {
+  margin: 0;
+  font-size: clamp(3rem, 8.9vw, 8rem);
+  line-height: 1.2;
+  text-align: center;
+}
+
+/*** Body Sports ***/
+
+.body-sports__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 3vw, 3rem);
+}
+
+.body-sports__card {
+  display: block;
+  min-width: 0;
+  color: inherit;
+  text-align: center;
+}
+
+.body-sports__image {
+  display: block;
+  width: min(100%, 353px);
+  height: auto;
+  margin-inline: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.body-sports__title {
+  display: block;
+  margin-top: 1rem;
+  font-size: 1rem;
+}
+
 /*** Body ***/
 
 .body {
@@ -179,6 +233,10 @@
 }
 
 @media (max-width: 767.98px) {
+  .body-sports__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .body__booking,
   .body__activities {
     grid-template-columns: 1fr;
@@ -187,6 +245,12 @@
   .body__contact-details {
     align-items: flex-start;
     flex-direction: column;
+  }
+}
+
+@media (max-width: 479.98px) {
+  .body-sports__grid {
+    grid-template-columns: 1fr;
   }
 }
 
