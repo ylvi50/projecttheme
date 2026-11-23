@@ -2343,7 +2343,7 @@
                 "layout_head_sports_20261123": {
                     "key": "layout_head_sports_20261123",
                     "name": "head_sports",
-                    "label": "Head-Sports",
+                    "label": "Headline",
                     "display": "block",
                     "sub_fields": [
                         {
@@ -2532,5 +2532,5 @@
             "json"
         ]
     },
-    "modified": 1795435490
+    "modified": 1795450136
 }
