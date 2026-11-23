@@ -100,9 +100,7 @@
 
 .body-sports__image {
   display: block;
-  width: min(100%, 353px);
-  height: auto;
-  margin-inline: auto;
+  width: 100%;
   aspect-ratio: 1;
   object-fit: cover;
 }

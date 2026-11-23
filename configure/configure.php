@@ -11,6 +11,32 @@ function _custom_theme_register_menu() {
 }
 add_action( 'init', '_custom_theme_register_menu' );
 
+function projecttheme_main_menu_icon( $item_output, $item, $depth, $args ) {
+    if ( empty( $args->theme_location ) || 'menu-main' !== $args->theme_location ) {
+        return $item_output;
+    }
+
+    $icons = array(
+        'time-table' => '<svg class="main-menu__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M8 3v4m8-4v4M3 10h18"></path></svg>',
+        'sports'     => '<svg class="main-menu__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="5"></circle><path d="m8.5 12-1.5 9 5-3 5 3-1.5-9"></path></svg>',
+        'premises'   => '<svg class="main-menu__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 9 5v8l-9 5-9-5V8l9-5Zm0 9 9-4M12 12 3 8m9 4v9"></path></svg>',
+        'contact'    => '<svg class="main-menu__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>',
+    );
+    $icon_key = sanitize_title( $item->title );
+
+    if ( ! isset( $icons[ $icon_key ] ) ) {
+        return $item_output;
+    }
+
+    $anchor_end = strpos( $item_output, '>' );
+    if ( false === $anchor_end ) {
+        return $item_output;
+    }
+
+    return substr_replace( $item_output, $icons[ $icon_key ], $anchor_end + 1, 0 );
+}
+add_filter( 'walker_nav_menu_start_el', 'projecttheme_main_menu_icon', 10, 4 );
+
 function custom_setup() {
     // Images
     add_theme_support( 'post-thumbnails' );

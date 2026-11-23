@@ -12,12 +12,29 @@
 <div id="page" class="site">
 
   <header id="masthead" class="site-header">
+  <div class="site-header__main">
     <div class="site-branding">
       <?php get_template_part( 'template-parts/components/logo' ); ?>
-
+      <form class="header-search" role="search" method="get" action="<?php echo esc_url( home_url( '/' ) ); ?>">
+        <label class="header-search__label" for="header-search-input"><?php esc_html_e( 'Search', 'textdomaintomodify' ); ?></label>
+        <input
+          id="header-search-input"
+          class="header-search__input"
+          type="search"
+          name="s"
+          value="<?php echo esc_attr( get_search_query() ); ?>"
+          placeholder="<?php esc_attr_e( 'Value', 'textdomaintomodify' ); ?>"
+        >
+        <button class="header-search__button" type="submit" aria-label="<?php esc_attr_e( 'Search', 'textdomaintomodify' ); ?>">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="10.8" cy="10.8" r="6.3"></circle>
+            <path d="m16 16 4.5 4.5"></path>
+          </svg>
+        </button>
+      </form>
     </div><!-- .site-branding -->
 
-    <nav id="site-navigation" class="main-navigation">
+    <nav id="site-navigation" class="main-navigation" aria-label="<?php esc_attr_e( 'Main navigation', 'textdomaintomodify' ); ?>">
         <button
           class="menu-toggle"
           type="button"
@@ -41,7 +58,9 @@
           )
         );
         ?>
-    </nav><!-- #site-navigation -->
+      </nav><!-- #site-navigation -->
+    </div><!-- .site-header__main -->
+    <div class="site-header__pattern" aria-hidden="true"></div>
   </header><!-- #masthead -->
 
   <div id="content" class="site-content">
