@@ -37,6 +37,21 @@ function projecttheme_main_menu_icon( $item_output, $item, $depth, $args ) {
 }
 add_filter( 'walker_nav_menu_start_el', 'projecttheme_main_menu_icon', 10, 4 );
 
+function projecttheme_contact_menu_link( $atts, $item, $args ) {
+    if (
+        empty( $args->theme_location )
+        || 'menu-main' !== $args->theme_location
+        || 'contact' !== sanitize_title( $item->title )
+    ) {
+        return $atts;
+    }
+
+    $atts['href'] = '#colophon';
+
+    return $atts;
+}
+add_filter( 'nav_menu_link_attributes', 'projecttheme_contact_menu_link', 10, 3 );
+
 function custom_setup() {
     // Images
     add_theme_support( 'post-thumbnails' );

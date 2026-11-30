@@ -6,8 +6,48 @@
   font-display: swap;
   font-family: 'Inter';
   font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/inter-v20-latin-regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Inter';
+  font-style: normal;
   font-weight: 400;
   src: url('../fonts/inter-v20-latin-regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  src: url('../fonts/inter-v20-latin-regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 200;
+  src: url('../fonts/inter-v20-latin-regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100;
+  src: url('../fonts/inter-v20-latin-regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-display: swap;
+  font-family: 'Archivo Black';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/archivo-black-v23-latin-regular.woff2') format('woff2');
 }
 
 @font-face {
@@ -30,7 +70,7 @@ body {
 body {
   color: var(--theme-color-tertiary);
   font-family: var(--theme-font-body);
-  font-size: var(--theme-font-size-small);
+  font-size: var(--theme-font-size-text);
   line-height: var(--theme-line-height-small);
 }
 
