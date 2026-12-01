@@ -27,38 +27,52 @@
   display: grid;
   place-items: center;
   isolation: isolate;
-  min-height: clamp(30rem, 75vh, 62.5rem);
+  height: 800px;
   text-align: center;
 }
 
 .head__image {
   position: absolute;
   z-index: -1;
-  top: 50%;
+  top: 45%;
   left: 50%;
   width: min(1440px, 100vw);
-  height: min(898px, 62.3611vw);
+  height: 800px;
   object-fit: contain;
   transform: translate(-50%, -50%);
 }
 
 .head__copy {
-  max-width: 100%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(1440px, 100vw);
+  height: 800px;
+  transform: translate(-50%, -50%);
 }
 
 .head__heading {
-  margin-bottom: 1.5rem;
-  font-size: clamp(3rem, 8vw, 8rem);
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  margin: 0;
+  font-size: 128px;
   line-height: 1;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
 }
 
 .head__subheading {
+  position: absolute;
+  top: 80%;
+  left: 50%;
   margin-bottom: 0;
   color: var(--theme-color-secondary);
   font-family: var(--theme-font-heading);
-  font-size: clamp(1.25rem, 3.5vw, 4.5rem);
+  font-size: 72px;
   font-weight: 400;
   text-align: center;
+  transform: translateX(-50%);
   white-space: nowrap;
 }
 
@@ -81,9 +95,11 @@
 
 .head-sports__heading {
   margin: 0;
-  font-size: clamp(3rem, 8.9vw, 8rem);
+  font-family: var(--theme-font-heading);
+  font-size: 72px;
   line-height: 1.2;
   text-align: center;
+  white-space: nowrap;
 }
 
 /*** Body Sports ***/
@@ -509,6 +525,19 @@
   text-align: center;
 }
 
+.body__cta,
+.body__activity-title,
+.btn-primary,
+.btn-secondary {
+  transition: var(--theme-transition);
+}
+
+.body__cta:hover,
+.body__cta:focus-visible {
+  background-color: var(--theme-color-tertiary);
+  color: var(--theme-color-primary);
+}
+
 .body__hours-heading {
   margin-bottom: 1rem;
   font-size: 1rem;
@@ -556,6 +585,12 @@
   transform: translate(-50%, -50%);
   font-size: 0.875rem;
   text-align: center;
+}
+
+.body__activity:hover .body__activity-title,
+.body__activity:focus-visible .body__activity-title {
+  background-color: var(--theme-color-tertiary);
+  color: var(--theme-color-primary);
 }
 
 @media (max-width: 767.98px) {
@@ -650,9 +685,21 @@
   color: white;
 }
 
+.btn-primary:hover,
+.btn-primary:focus-visible {
+  background-color: var(--theme-color-tertiary);
+  color: var(--theme-color-primary);
+}
+
 .btn-secondary {
   background-color: var(--theme-color-secondary);
   color: #FF6203;
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus-visible {
+  background-color: var(--theme-color-tertiary);
+  color: var(--theme-color-primary);
 }
 
 
