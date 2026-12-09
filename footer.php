@@ -1,6 +1,27 @@
 
   </div><!-- #content -->
 
+  <?php
+  $imprint_page = get_page_by_path( 'imprint' );
+  if ( ! $imprint_page ) {
+    $imprint_page = get_page_by_path( 'impressum' );
+  }
+
+  $privacy_policy_url = get_privacy_policy_url();
+  if ( ! $privacy_policy_url ) {
+    $privacy_page = get_page_by_path( 'privacy-policy' );
+    if ( ! $privacy_page ) {
+      $privacy_page = get_page_by_path( 'datenschutz' );
+    }
+    if ( ! $privacy_page ) {
+      $privacy_page = get_page_by_path( 'datenschutzerklaerung' );
+    }
+    if ( $privacy_page ) {
+      $privacy_policy_url = get_permalink( $privacy_page );
+    }
+  }
+  ?>
+
   <footer id="colophon" class="site-footer footer-module">
     <div class="footer-content container-lg">
       <div class="footer-module__columns">
@@ -52,6 +73,19 @@
           </ul>
         </section>
       </div>
+
+      <?php if ( $imprint_page || $privacy_policy_url ) : ?>
+        <nav class="footer-module__legal" aria-label="<?php esc_attr_e( 'Legal information', 'textdomaintomodify' ); ?>">
+          <ul class="footer-module__legal-list">
+            <?php if ( $imprint_page ) : ?>
+              <li><a href="<?php echo esc_url( get_permalink( $imprint_page ) ); ?>"><?php esc_html_e( 'Imprint', 'textdomaintomodify' ); ?></a></li>
+            <?php endif; ?>
+            <?php if ( $privacy_policy_url ) : ?>
+              <li><a href="<?php echo esc_url( $privacy_policy_url ); ?>"><?php esc_html_e( 'Privacy Policy', 'textdomaintomodify' ); ?></a></li>
+            <?php endif; ?>
+          </ul>
+        </nav>
+      <?php endif; ?>
     </div>
   </footer><!-- #colophon -->
 </div><!-- #page -->

@@ -7,6 +7,23 @@
     <?php wp_head(); ?>
 </head>
 
+<!-- Google Analytics 4 -->
+<script type="text/plain"
+data-cookieconsent="statistics"
+src="https://www.googletagmanager.com/gtag/js?id=G-ZNVRS7D1YW">
+</script>
+<script type="text/plain"
+data-cookieconsent="statistics">
+window.dataLayer = window.dataLayer || [];
+function gtag() {
+dataLayer.push(arguments);
+}
+gtag('js', new Date());
+gtag('config', 'G-ZNVRS7D1YW');
+</script>
+
+<script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="fb9d669e-591b-418e-bff1-4d5b127a21b2" data-blockingmode="auto" type="text/javascript"></script>
+
 <body <?php body_class(); ?>>
 <?php wp_body_open(); ?>
 <div id="page" class="site">
