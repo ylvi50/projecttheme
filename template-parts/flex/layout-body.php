@@ -10,6 +10,7 @@ $email        = get_sub_field('email');
 $cta          = get_sub_field('cta');
 $opening_hours = get_sub_field('opening_hours');
 $activity_cards = get_sub_field('activity_cards');
+$hours_heading_tag = $heading ? 'h3' : 'h2';
 
 $cta_url    = is_array($cta) && !empty($cta['url']) ? $cta['url'] : '';
 $cta_title  = is_array($cta) && !empty($cta['title']) ? $cta['title'] : '';
@@ -63,7 +64,7 @@ $cta_rel    = $cta_target === '_blank' ? 'noopener noreferrer' : '';
 
     <?php if (is_array($opening_hours) && $opening_hours): ?>
       <div class="body__hours">
-        <h3 class="body__hours-heading"><?php echo esc_html__('Opening times', 'projecttheme'); ?></h3>
+        <<?php echo tag_escape($hours_heading_tag); ?> class="body__hours-heading"><?php echo esc_html__('Opening times', 'projecttheme'); ?></<?php echo tag_escape($hours_heading_tag); ?>>
         <div class="body__hours-list">
           <?php foreach ($opening_hours as $hour): ?>
             <?php

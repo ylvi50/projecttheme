@@ -26,7 +26,7 @@ $col_md  = 12 / max(1, $columns);
         </div>
       <?php endif; ?>
       <div class="card-body d-flex flex-column">
-        <?php if ($ttl): ?><h3 class="h5 card-title"><?php echo esc_html($ttl); ?></h3><?php endif; ?>
+        <?php if ($ttl): ?><h2 class="h5 card-title"><?php echo esc_html($ttl); ?></h2><?php endif; ?>
         <?php if ($txt): ?><p class="card-text mb-3"><?php echo esc_html($txt); ?></p><?php endif; ?>
         <?php if ($url): ?>
           <div class="mt-auto">

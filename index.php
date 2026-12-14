@@ -6,11 +6,27 @@ get_header();
     <main id="main" class="site-main">
 
       <?php
-      while(have_posts()) : the_post();
+      $is_singular_view = is_singular();
+      if (!$is_singular_view && have_posts()) :
+        $archive_title = get_the_archive_title();
+        if ($archive_title) :
+        ?>
+        <h1><?php echo esc_html(wp_strip_all_tags($archive_title)); ?></h1>
+        <?php
+        endif;
+      endif;
+
+      while (have_posts()) : the_post();
       ?>
 
         <section>
-          <?php the_title('<h1>', '</h1>'); ?>
+          <?php
+          if ($is_singular_view) {
+            the_title('<h1>', '</h1>');
+          } else {
+            the_title('<h2>', '</h2>');
+          }
+          ?>
 
           <?php
           the_content();
