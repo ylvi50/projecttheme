@@ -98,10 +98,10 @@
 .head-sports__heading {
   margin: 0;
   font-family: var(--theme-font-heading);
-  font-size: 72px;
+  font-size: clamp(2rem, 5vw, 4.5rem);
   line-height: 1.2;
   text-align: center;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
 }
 
 /*** Body Sports ***/
@@ -621,12 +621,19 @@
   .head__heading {
     top: 43%;
     width: 100%;
-    font-size: clamp(2rem, 10vw, 3.5rem);
+    font-size: clamp(1.5rem, 8vw, 3.5rem);
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
 
   .head__subheading {
     top: 76%;
-    font-size: clamp(0.875rem, 4vw, 1.5rem);
+    font-size: clamp(0.75rem, 3.5vw, 1.5rem);
+  }
+
+  .body__contact .body__heading {
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
 
   .body-time-table__overview,
