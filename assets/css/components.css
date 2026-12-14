@@ -66,10 +66,12 @@
   position: absolute;
   top: 80%;
   left: 50%;
+  box-sizing: border-box;
+  width: 100%;
   margin-bottom: 0;
   color: #ebebeb;
   font-family: var(--theme-font-heading);
-  font-size: 72px;
+  font-size: clamp(0.875rem, 4vw, 4rem);
   font-weight: 400;
   text-align: center;
   transform: translateX(-50%);
@@ -624,10 +626,7 @@
 
   .head__subheading {
     top: 76%;
-    width: 90%;
-    font-size: clamp(1.125rem, 4.5vw, 1.5rem);
-    line-height: 1.2;
-    white-space: normal;
+    font-size: clamp(0.875rem, 4vw, 1.5rem);
   }
 
   .body-time-table__overview,
