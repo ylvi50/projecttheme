@@ -24,7 +24,7 @@ $image_id   = get_sub_field('image');
     <?php endif; ?>
 
     <?php if ($subheading): ?>
-      <p class="head__subheading"><?php echo esc_html($subheading); ?></p>
+      <h2 class="head__subheading"><?php echo esc_html($subheading); ?></h2>
     <?php endif; ?>
   </div>
 </div>
