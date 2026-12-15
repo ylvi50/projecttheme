@@ -68,7 +68,7 @@ body {
 }
 
 body {
-  color: var(--theme-color-tertiary);
+  color: var(--theme-color-text);
   font-family: var(--theme-font-body);
   font-size: var(--theme-font-size-text);
   line-height: var(--theme-line-height-small);

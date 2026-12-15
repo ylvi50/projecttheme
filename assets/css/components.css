@@ -274,7 +274,7 @@
   justify-content: space-between;
   gap: 1rem;
   padding: 0.9rem 0;
-  border-bottom: 1px solid #b9b9b9;
+  border-bottom: 1px solid var(--theme-color-border);
   font-size: 1.125rem;
 }
 
@@ -390,7 +390,7 @@
   justify-content: space-between;
   gap: 1.25rem;
   padding: 0.45rem 0.75rem;
-  border: 1px solid #d5d5d5;
+  border: 1px solid var(--theme-color-border);
   border-radius: 0.5rem;
   font-size: 0.875rem;
 }
@@ -447,7 +447,8 @@
 
 .body-time-table__slot.is-available {
   border-color: transparent;
-  background-color: #fff;
+  background-color: var(--theme-color-surface);
+  color: var(--theme-color-text);
 }
 
 .body-time-table__slot.is-available::after {

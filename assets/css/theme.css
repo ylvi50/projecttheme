@@ -41,3 +41,61 @@
   color: inherit;
   text-underline-offset: 0.2em;
 }
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --theme-color-body: #121212;
+  --theme-color-surface: #1E1E1E;
+  --theme-color-secondary: #303030;
+  --theme-color-text: #F2F2F2;
+  --theme-color-border: #494949;
+}
+
+:root[data-theme="dark"] .head-sports,
+:root[data-theme="dark"] .body {
+  color: var(--theme-color-text);
+}
+
+:root[data-theme="dark"] .head-sports {
+  background-color: var(--theme-color-surface);
+}
+
+:root[data-theme="dark"] .home .body,
+:root[data-theme="dark"] .front-page .body {
+  background-color: var(--theme-color-body);
+}
+
+:root[data-theme="dark"] .body-premises,
+:root[data-theme="dark"] .body-time-table,
+:root[data-theme="dark"] .body__intro {
+  color: var(--theme-color-text);
+}
+
+:root[data-theme="dark"] .body-time-table__period-control {
+  background-color: var(--theme-color-surface);
+}
+
+:root[data-theme="dark"] .body-time-table__slot:not(.is-available) {
+  background-color: #393939;
+  color: var(--theme-color-text);
+}
+
+:root[data-theme="dark"] footer:not(.footer-module) {
+  color: var(--theme-color-text);
+}
+
+:root[data-theme="dark"] .form-control,
+:root[data-theme="dark"] .form-select,
+:root[data-theme="dark"] input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not(.header-search__input),
+:root[data-theme="dark"] textarea,
+:root[data-theme="dark"] select {
+  border-color: var(--theme-color-border);
+  background-color: var(--theme-color-surface);
+  color: var(--theme-color-text);
+}
+
+:root[data-theme="dark"] .table {
+  --bs-table-bg: var(--theme-color-surface);
+  --bs-table-color: var(--theme-color-text);
+  --bs-table-border-color: var(--theme-color-border);
+}

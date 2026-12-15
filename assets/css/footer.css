@@ -4,7 +4,7 @@
 footer {
   background-color: var(--theme-color-secondary);
   display: block;
-  color: var(--theme-color-tertiary);
+  color: var(--theme-color-text);
 }
 
 /*** Footer module ***/

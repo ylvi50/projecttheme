@@ -4,6 +4,15 @@
   <meta charset="<?php bloginfo( 'charset' ); ?>">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="profile" href="http://gmpg.org/xfn/11">
+  <script>
+    try {
+      if (localStorage.getItem('projecttheme-color-scheme') === 'dark') {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    } catch (error) {
+      console.error('Unable to restore the saved color theme.', error);
+    }
+  </script>
     <?php wp_head(); ?>
 </head>
 
@@ -49,6 +58,22 @@ gtag('config', 'G-ZNVRS7D1YW');
           </svg>
         </button>
       </form>
+      <button
+        class="theme-toggle"
+        type="button"
+        aria-label="<?php esc_attr_e( 'Switch to dark mode', 'textdomaintomodify' ); ?>"
+        aria-pressed="false"
+        data-label-dark="<?php esc_attr_e( 'Switch to dark mode', 'textdomaintomodify' ); ?>"
+        data-label-light="<?php esc_attr_e( 'Switch to light mode', 'textdomaintomodify' ); ?>"
+      >
+        <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M20.5 14.5A8 8 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"></path>
+        </svg>
+        <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+        </svg>
+      </button>
     </div><!-- .site-branding -->
 
     <nav id="site-navigation" class="main-navigation" aria-label="<?php esc_attr_e( 'Main navigation', 'textdomaintomodify' ); ?>">
