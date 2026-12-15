@@ -64,12 +64,21 @@ function projecttheme_redirect_page_searches() {
         'timetable'  => 'time-table',
     );
     $search_term = sanitize_title( get_search_query( false ) );
+    $matched_destinations = array();
 
-    if ( ! isset( $search_routes[ $search_term ] ) ) {
+    foreach ( $search_routes as $route_term => $route_destination ) {
+        if ( false !== strpos( '-' . $search_term . '-', '-' . $route_term . '-' ) ) {
+            $matched_destinations[] = $route_destination;
+        }
+    }
+
+    $matched_destinations = array_unique( $matched_destinations );
+
+    if ( 1 !== count( $matched_destinations ) ) {
         return;
     }
 
-    $destination = $search_routes[ $search_term ];
+    $destination = reset( $matched_destinations );
     $menu_locations = get_nav_menu_locations();
 
     if ( ! empty( $menu_locations['menu-main'] ) ) {
