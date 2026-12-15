@@ -592,8 +592,10 @@
 .home .body__cta,
 .front-page .body__cta,
 .home .body__activity-title,
-.front-page .body__activity-title {
-  font-size: 1.125rem;
+.front-page .body__activity-title,
+.home .btn,
+.front-page .btn {
+  font-size: clamp(1.25rem, 1.8vw, 1.5rem);
 }
 
 .body__activity:hover .body__activity-title,
