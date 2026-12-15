@@ -42,6 +42,66 @@
   text-underline-offset: 0.2em;
 }
 
+/* Cache-safe styles for the versioned entrypoint's unversioned CSS imports. */
+:root {
+  color-scheme: light;
+  --theme-color-surface: #FFFFFF;
+  --theme-color-text: var(--theme-color-tertiary);
+  --theme-color-border: #D5D5D5;
+}
+
+.header-search {
+  background-color: var(--theme-color-surface);
+}
+
+.header-search__input,
+.header-search__button {
+  color: var(--theme-color-text);
+}
+
+.theme-toggle {
+  box-sizing: border-box;
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0.45rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--theme-color-tertiary);
+  cursor: pointer;
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.theme-toggle__icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.theme-toggle__icon--sun {
+  display: none;
+}
+
+:root[data-theme="dark"] .theme-toggle__icon--moon {
+  display: none;
+}
+
+:root[data-theme="dark"] .theme-toggle__icon--sun {
+  display: block;
+}
+
 :root[data-theme="dark"] {
   color-scheme: dark;
   --theme-color-body: #121212;
@@ -49,6 +109,10 @@
   --theme-color-secondary: #303030;
   --theme-color-text: #F2F2F2;
   --theme-color-border: #494949;
+}
+
+:root[data-theme="dark"] body {
+  color: var(--theme-color-text);
 }
 
 :root[data-theme="dark"] .head-sports,
@@ -72,7 +136,13 @@
 }
 
 :root[data-theme="dark"] .body-time-table__period-control {
+  border-color: var(--theme-color-border);
   background-color: var(--theme-color-surface);
+}
+
+:root[data-theme="dark"] .body-time-table__slot.is-available {
+  background-color: var(--theme-color-surface);
+  color: var(--theme-color-text);
 }
 
 :root[data-theme="dark"] .body-time-table__slot:not(.is-available) {
