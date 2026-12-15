@@ -14,6 +14,14 @@
 @import url("components.css");
 @import url("pages.css");
 
+/* Keep this override in the versioned entrypoint because imported stylesheets are unversioned. */
+.home .body__cta,
+.front-page .body__cta,
+.home .body__activity-title,
+.front-page .body__activity-title {
+  font-size: 1.125rem;
+}
+
 .footer-module__legal {
   text-align: center;
 }
