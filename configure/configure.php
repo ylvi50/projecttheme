@@ -52,6 +52,61 @@ function projecttheme_contact_menu_link( $atts, $item, $args ) {
 }
 add_filter( 'nav_menu_link_attributes', 'projecttheme_contact_menu_link', 10, 3 );
 
+function projecttheme_redirect_page_searches() {
+    if ( ! is_search() ) {
+        return;
+    }
+
+    $search_routes = array(
+        'sports'     => 'sports',
+        'premises'   => 'premises',
+        'time-table' => 'time-table',
+        'timetable'  => 'time-table',
+    );
+    $search_term = sanitize_title( get_search_query( false ) );
+
+    if ( ! isset( $search_routes[ $search_term ] ) ) {
+        return;
+    }
+
+    $destination = $search_routes[ $search_term ];
+    $menu_locations = get_nav_menu_locations();
+
+    if ( ! empty( $menu_locations['menu-main'] ) ) {
+        $menu_items = wp_get_nav_menu_items( $menu_locations['menu-main'] );
+
+        if ( is_array( $menu_items ) ) {
+            foreach ( $menu_items as $menu_item ) {
+                if ( $destination !== sanitize_title( $menu_item->title ) ) {
+                    continue;
+                }
+
+                if ( wp_safe_redirect( $menu_item->url ) ) {
+                    exit;
+                }
+            }
+        }
+    }
+
+    $pages = get_pages( array( 'post_status' => 'publish' ) );
+
+    if ( ! is_array( $pages ) ) {
+        return;
+    }
+
+    foreach ( $pages as $page ) {
+        if (
+            $destination === sanitize_title( $page->post_title )
+            || $destination === $page->post_name
+        ) {
+            if ( wp_safe_redirect( get_permalink( $page ) ) ) {
+                exit;
+            }
+        }
+    }
+}
+add_action( 'template_redirect', 'projecttheme_redirect_page_searches' );
+
 function custom_setup() {
     // Images
     add_theme_support( 'post-thumbnails' );

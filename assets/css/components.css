@@ -589,6 +589,13 @@
   text-align: center;
 }
 
+.home .body__cta,
+.front-page .body__cta,
+.home .body__activity-title,
+.front-page .body__activity-title {
+  font-size: 1.125rem;
+}
+
 .body__activity:hover .body__activity-title,
 .body__activity:focus-visible .body__activity-title {
   background-color: var(--theme-color-tertiary);

@@ -24,7 +24,12 @@ get_header();
           if ($is_singular_view) {
             the_title('<h1>', '</h1>');
           } else {
-            the_title('<h2>', '</h2>');
+            printf(
+              '<h2><a href="%s">',
+              esc_url(get_permalink())
+            );
+            the_title();
+            echo '</a></h2>';
           }
           ?>
 
