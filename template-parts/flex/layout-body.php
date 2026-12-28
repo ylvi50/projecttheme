@@ -63,8 +63,19 @@ $cta_rel    = $cta_target === '_blank' ? 'noopener noreferrer' : '';
     </div>
 
     <?php if (is_array($opening_hours) && $opening_hours): ?>
-      <div class="body__hours">
+      <div class="body__hours" data-opening-hours>
         <<?php echo tag_escape($hours_heading_tag); ?> class="body__hours-heading"><?php echo esc_html__('Opening times', 'projecttheme'); ?></<?php echo tag_escape($hours_heading_tag); ?>>
+        <p
+          class="body__open-status"
+          data-opening-status
+          data-open-label="<?php esc_attr_e('Open now', 'projecttheme'); ?>"
+          data-open-until-label="<?php esc_attr_e('Open now - until %s', 'projecttheme'); ?>"
+          data-closed-label="<?php esc_attr_e('Closed', 'projecttheme'); ?>"
+          data-unknown-label="<?php esc_attr_e('Opening status unavailable', 'projecttheme'); ?>"
+          role="status"
+          aria-live="polite"
+          hidden
+        ></p>
         <div class="body__hours-list">
           <?php foreach ($opening_hours as $hour): ?>
             <?php
@@ -74,7 +85,7 @@ $cta_rel    = $cta_target === '_blank' ? 'noopener noreferrer' : '';
               continue;
             }
             ?>
-            <div class="body__hours-row">
+            <div class="body__hours-row" data-opening-row data-opening-day="<?php echo esc_attr($day); ?>" data-opening-times="<?php echo esc_attr($times); ?>">
               <span><?php echo esc_html($day); ?></span>
               <span><?php echo esc_html($times); ?></span>
             </div>

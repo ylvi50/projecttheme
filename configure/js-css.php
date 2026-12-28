@@ -11,6 +11,11 @@ function projecttheme_enqueue_assets() {
 	$bootstrap_js  = $theme_path . '/assets/js/bootstrap.bundle.min.js';
 	$theme_css     = $theme_path . '/assets/css/theme.css';
 	$theme_js      = $theme_path . '/assets/js/main.js';
+	$time_table_js = $theme_path . '/assets/js/time-table.js';
+	$premises_js   = $theme_path . '/assets/js/premises.js';
+	$search_js     = $theme_path . '/assets/js/search.js';
+	$sports_js     = $theme_path . '/assets/js/sports.js';
+	$home_js       = $theme_path . '/assets/js/home.js';
 	$theme_styles  = glob( $theme_path . '/assets/css/*.css' );
 	$theme_version = $theme_css && file_exists( $theme_css ) ? filemtime( $theme_css ) : null;
 
@@ -57,11 +62,66 @@ function projecttheme_enqueue_assets() {
 	);
 
 	wp_enqueue_script( 'projecttheme-main' );
+
+	wp_enqueue_script(
+		'projecttheme-time-table',
+		$theme_uri . '/assets/js/time-table.js',
+		array(),
+		file_exists( $time_table_js ) ? filemtime( $time_table_js ) : null,
+		true
+	);
+
+	wp_enqueue_script(
+		'projecttheme-search',
+		$theme_uri . '/assets/js/search.js',
+		array(),
+		file_exists( $search_js ) ? filemtime( $search_js ) : null,
+		true
+	);
+
+	wp_enqueue_script(
+		'projecttheme-premises',
+		$theme_uri . '/assets/js/premises.js',
+		array(),
+		file_exists( $premises_js ) ? filemtime( $premises_js ) : null,
+		true
+	);
+
+	wp_enqueue_script(
+		'projecttheme-sports',
+		$theme_uri . '/assets/js/sports.js',
+		array(),
+		file_exists( $sports_js ) ? filemtime( $sports_js ) : null,
+		true
+	);
+
+	wp_enqueue_script(
+		'projecttheme-home',
+		$theme_uri . '/assets/js/home.js',
+		array(),
+		file_exists( $home_js ) ? filemtime( $home_js ) : null,
+		true
+	);
+
+	wp_localize_script(
+		'projecttheme-search',
+		'projectthemeSearch',
+		array(
+			'endpoint' => esc_url_raw( rest_url( 'projecttheme/v1/search' ) ),
+			'labels'   => array(
+				'loading'       => __( 'Searching…', 'projecttheme' ),
+				'noResults'     => __( 'No matching pages found. Press Enter to search the site.', 'projecttheme' ),
+				'resultSingular'=> __( '1 result found.', 'projecttheme' ),
+				'resultPlural'  => __( '%d results found.', 'projecttheme' ),
+				'error'         => __( 'Search is temporarily unavailable. Press Enter to search the site.', 'projecttheme' ),
+			),
+		)
+	);
 }
 add_action( 'wp_enqueue_scripts', 'projecttheme_enqueue_assets', 10 );
 
 function projecttheme_main_script_as_module( $tag, $handle, $src ) {
-	if ( 'projecttheme-main' !== $handle ) {
+	if ( ! in_array( $handle, array( 'projecttheme-main', 'projecttheme-time-table', 'projecttheme-search', 'projecttheme-premises', 'projecttheme-sports', 'projecttheme-home' ), true ) ) {
 		return $tag;
 	}
 

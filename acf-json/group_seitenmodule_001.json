@@ -2364,7 +2364,7 @@
                             "name": "calendar_days",
                             "aria-label": "",
                             "type": "repeater",
-                            "instructions": "Add one row for each day to display in the weekly calendar.",
+                            "instructions": "Add one row for each weekday. Its slots repeat every week when browsing the calendar.",
                             "required": 0,
                             "conditional_logic": 0,
                             "wrapper": {
@@ -2451,6 +2451,50 @@
                                             "aria-label": "",
                                             "type": "text",
                                             "instructions": "",
+                                            "required": 0,
+                                            "conditional_logic": 0,
+                                            "wrapper": {
+                                                "width": "",
+                                                "class": "",
+                                                "id": ""
+                                            },
+                                            "default_value": "",
+                                            "maxlength": "",
+                                            "allow_in_bindings": 0,
+                                            "placeholder": "",
+                                            "prepend": "",
+                                            "append": "",
+                                            "parent_repeater": "field_body_time_table_calendar_slots_20261123"
+                                        },
+                                        {
+                                            "key": "field_body_time_table_slot_sport_20261228",
+                                            "label": "Sport",
+                                            "name": "sport",
+                                            "aria-label": "",
+                                            "type": "text",
+                                            "instructions": "Used by the sport filter and booking request.",
+                                            "required": 0,
+                                            "conditional_logic": 0,
+                                            "wrapper": {
+                                                "width": "",
+                                                "class": "",
+                                                "id": ""
+                                            },
+                                            "default_value": "",
+                                            "maxlength": "",
+                                            "allow_in_bindings": 0,
+                                            "placeholder": "",
+                                            "prepend": "",
+                                            "append": "",
+                                            "parent_repeater": "field_body_time_table_calendar_slots_20261123"
+                                        },
+                                        {
+                                            "key": "field_body_time_table_slot_room_20261228",
+                                            "label": "Hall / room",
+                                            "name": "room",
+                                            "aria-label": "",
+                                            "type": "text",
+                                            "instructions": "Used by the room filter and booking request.",
                                             "required": 0,
                                             "conditional_logic": 0,
                                             "wrapper": {
@@ -2735,7 +2779,7 @@
                                 "class": "",
                                 "id": ""
                             },
-                            "default_value": "Sponsor by",
+                            "default_value": "Sponsored by",
                             "maxlength": "",
                             "allow_in_bindings": 0,
                             "placeholder": "",
@@ -2955,6 +2999,111 @@
                                     },
                                     "return_format": "array",
                                     "parent_repeater": "field_body_sports_cards_20261123"
+                                },
+                                {
+                                    "key": "field_body_sports_category_20261228",
+                                    "label": "Category",
+                                    "name": "category",
+                                    "aria-label": "",
+                                    "type": "select",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "choices": {
+                                        "ball_sports": "Ball sports",
+                                        "martial_arts": "Martial arts",
+                                        "dance_gymnastics": "Dance & Gymnastics",
+                                        "fitness": "Fitness",
+                                        "other": "Other"
+                                    },
+                                    "default_value": "",
+                                    "return_format": "value",
+                                    "multiple": 0,
+                                    "allow_null": 1,
+                                    "ui": 0,
+                                    "ajax": 0,
+                                    "placeholder": "Select category",
+                                    "create_options": 0,
+                                    "save_options": 0,
+                                    "parent_repeater": "field_body_sports_cards_20261123"
+                                },
+                                {
+                                    "key": "field_body_sports_setting_20261228",
+                                    "label": "Indoor / Outdoor",
+                                    "name": "setting",
+                                    "aria-label": "",
+                                    "type": "select",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "choices": {
+                                        "indoor": "Indoor",
+                                        "outdoor": "Outdoor",
+                                        "both": "Indoor & Outdoor"
+                                    },
+                                    "default_value": "",
+                                    "return_format": "value",
+                                    "multiple": 0,
+                                    "allow_null": 1,
+                                    "ui": 0,
+                                    "ajax": 0,
+                                    "placeholder": "Select setting",
+                                    "create_options": 0,
+                                    "save_options": 0,
+                                    "parent_repeater": "field_body_sports_cards_20261123"
+                                },
+                                {
+                                    "key": "field_body_sports_coach_20261228",
+                                    "label": "Coach / Trainer",
+                                    "name": "coach",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "allow_in_bindings": 0,
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_body_sports_cards_20261123"
+                                },
+                                {
+                                    "key": "field_body_sports_training_times_20261228",
+                                    "label": "Training Times",
+                                    "name": "training_times",
+                                    "aria-label": "",
+                                    "type": "textarea",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "rows": 3,
+                                    "placeholder": "",
+                                    "new_lines": "br",
+                                    "parent_repeater": "field_body_sports_cards_20261123"
                                 }
                             ]
                         }
@@ -3091,6 +3240,95 @@
                                     "prepend": "",
                                     "append": "",
                                     "parent_repeater": "field_body_premises_halls_20261123"
+                                },
+                                {
+                                    "key": "field_body_premises_hall_size_20261228",
+                                    "label": "Size (m²)",
+                                    "name": "size",
+                                    "aria-label": "",
+                                    "type": "number",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "min": 0,
+                                    "max": "",
+                                    "step": "0.1",
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_body_premises_halls_20261123"
+                                },
+                                {
+                                    "key": "field_body_premises_hall_floor_20261228",
+                                    "label": "Flooring",
+                                    "name": "floor",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "allow_in_bindings": 0,
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_body_premises_halls_20261123"
+                                },
+                                {
+                                    "key": "field_body_premises_hall_equipment_20261228",
+                                    "label": "Equipment",
+                                    "name": "equipment",
+                                    "aria-label": "",
+                                    "type": "textarea",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "rows": 3,
+                                    "placeholder": "",
+                                    "new_lines": "br",
+                                    "parent_repeater": "field_body_premises_halls_20261123"
+                                },
+                                {
+                                    "key": "field_body_premises_hall_capacity_20261228",
+                                    "label": "Max. persons",
+                                    "name": "capacity",
+                                    "aria-label": "",
+                                    "type": "number",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "min": 1,
+                                    "max": "",
+                                    "step": 1,
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_body_premises_halls_20261123"
                                 }
                             ]
                         },
@@ -3182,6 +3420,95 @@
                                     "default_value": "",
                                     "maxlength": "",
                                     "allow_in_bindings": 0,
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_body_premises_areas_rooms_20261123"
+                                },
+                                {
+                                    "key": "field_body_premises_area_size_20261228",
+                                    "label": "Size (m²)",
+                                    "name": "size",
+                                    "aria-label": "",
+                                    "type": "number",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "min": 0,
+                                    "max": "",
+                                    "step": "0.1",
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_body_premises_areas_rooms_20261123"
+                                },
+                                {
+                                    "key": "field_body_premises_area_floor_20261228",
+                                    "label": "Flooring",
+                                    "name": "floor",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "allow_in_bindings": 0,
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_body_premises_areas_rooms_20261123"
+                                },
+                                {
+                                    "key": "field_body_premises_area_equipment_20261228",
+                                    "label": "Equipment",
+                                    "name": "equipment",
+                                    "aria-label": "",
+                                    "type": "textarea",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "rows": 3,
+                                    "placeholder": "",
+                                    "new_lines": "br",
+                                    "parent_repeater": "field_body_premises_areas_rooms_20261123"
+                                },
+                                {
+                                    "key": "field_body_premises_area_capacity_20261228",
+                                    "label": "Max. persons",
+                                    "name": "capacity",
+                                    "aria-label": "",
+                                    "type": "number",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "min": 1,
+                                    "max": "",
+                                    "step": 1,
                                     "placeholder": "",
                                     "prepend": "",
                                     "append": "",

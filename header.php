@@ -49,7 +49,11 @@ gtag('config', 'G-ZNVRS7D1YW');
           type="search"
           name="s"
           value="<?php echo esc_attr( get_search_query() ); ?>"
-          placeholder="<?php esc_attr_e( 'Value', 'textdomaintomodify' ); ?>"
+          placeholder="<?php esc_attr_e( 'Search the site', 'projecttheme' ); ?>"
+          autocomplete="off"
+          aria-controls="header-search-suggestions"
+          aria-expanded="false"
+          aria-describedby="header-search-status"
         >
         <button class="header-search__button" type="submit" aria-label="<?php esc_attr_e( 'Search', 'textdomaintomodify' ); ?>">
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
@@ -57,6 +61,10 @@ gtag('config', 'G-ZNVRS7D1YW');
             <path d="m16 16 4.5 4.5"></path>
           </svg>
         </button>
+        <div class="header-search__dropdown" id="header-search-suggestions" role="region" aria-label="<?php esc_attr_e( 'Search suggestions', 'projecttheme' ); ?>" hidden>
+          <ul class="header-search__results" data-search-results></ul>
+          <p class="header-search__status" id="header-search-status" data-search-status role="status" aria-live="polite"></p>
+        </div>
       </form>
       <button
         class="theme-toggle"

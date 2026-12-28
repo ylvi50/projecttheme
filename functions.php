@@ -20,6 +20,10 @@ include( 'configure/editor.php' );
 
 include( 'configure/js-css.php' );
 
+// SEARCH
+
+include( 'configure/search.php' );
+
 // SHORTCODES
 
 include( 'configure/shortcodes.php' );

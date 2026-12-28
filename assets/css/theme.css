@@ -140,6 +140,11 @@
   background-color: var(--theme-color-surface);
 }
 
+:root[data-theme="dark"] .body-time-table__dialog {
+  background-color: var(--theme-color-surface);
+  color: var(--theme-color-text);
+}
+
 :root[data-theme="dark"] .body-time-table__slot.is-available {
   background-color: var(--theme-color-surface);
   color: var(--theme-color-text);

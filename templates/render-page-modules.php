@@ -8,8 +8,9 @@ if (!function_exists('have_rows') || !have_rows('page_modules')) {
   return;
 }
 
+$module_index = 0;
 while (have_rows('page_modules')) : the_row();
-
+  $module_index++;
 
   // Section-Optionen 
   $opts = [
@@ -20,6 +21,9 @@ while (have_rows('page_modules')) : the_row();
     'id'         => get_sub_field('id-anchor') ?: '',
     'show_on'    => get_sub_field('show-on') ?: 'everywhere',
   ];
+  if (!$opts['id']) {
+    $opts['id'] = sprintf('projecttheme-section-%d-%d', get_the_ID(), $module_index);
+  }
 
   // Öffne Section-Hülle nur, wenn Helper existieren – sonst simple Wrapper
   if (function_exists('section_open')) {

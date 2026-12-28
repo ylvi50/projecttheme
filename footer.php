@@ -65,7 +65,7 @@
         </section>
 
         <section class="footer-module__column">
-          <h2 class="footer-module__heading"><?php esc_html_e( 'Sponsor by', 'textdomaintomodify' ); ?></h2>
+          <h2 class="footer-module__heading"><?php esc_html_e( 'Sponsored by', 'projecttheme' ); ?></h2>
           <ul class="footer-module__sponsors">
             <li><?php echo esc_html( 'Raiffeisen' ); ?></li>
             <li><?php echo esc_html( 'Sportshop.at' ); ?></li>
