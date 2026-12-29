@@ -42,50 +42,6 @@
   transform: translate(-50%, -50%);
 }
 
-.head__field-lines {
-  position: absolute;
-  z-index: -1;
-  top: 45%;
-  left: 50%;
-  width: min(1440px, 100vw);
-  height: 800px;
-  overflow: visible;
-  transform: translate(-50%, -50%);
-}
-
-.head__field-lines > * {
-  fill: none;
-  stroke: var(--theme-color-primary);
-  stroke-width: 3;
-  stroke-dasharray: 1;
-  stroke-dashoffset: 1;
-  opacity: 0.6;
-  vector-effect: non-scaling-stroke;
-  animation: head-field-draw 2.4s ease-out forwards;
-}
-
-.head__field-lines > :nth-child(2) {
-  animation-delay: 0.15s;
-}
-
-.head__field-lines > :nth-child(3) {
-  animation-delay: 0.3s;
-}
-
-.head__field-lines > :nth-child(4) {
-  animation-delay: 0.45s;
-}
-
-.head__field-lines > :nth-child(5) {
-  animation-delay: 0.6s;
-}
-
-@keyframes head-field-draw {
-  to {
-    stroke-dashoffset: 0;
-  }
-}
-
 .head__copy {
   position: absolute;
   top: 50%;
@@ -1194,13 +1150,6 @@
     transform: translate(-50%, -50%) rotate(90deg);
   }
 
-  .head__field-lines {
-    top: 50%;
-    width: min(100vh, 800px);
-    height: 100vw;
-    transform: translate(-50%, -50%) rotate(90deg);
-  }
-
   .head__copy {
     width: 100%;
     height: 100%;
@@ -1335,10 +1284,6 @@
     transform: none;
   }
 
-  .head__field-lines > * {
-    animation: none;
-    stroke-dashoffset: 0;
-  }
 }
 
 /*** Button ***/
